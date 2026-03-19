@@ -16,7 +16,7 @@ app.add_middleware(
 
 service = RecService()
 
-@app.get("/recommend", response_model=RecommendationResponse)
+@app.get("/api/recommend", response_model=RecommendationResponse)
 async def recommend(user_id: int = 1, query: str = Query("", description="Search query")):
     try:
         recs = service.get_user_recs(user_id, search_query=query)
@@ -24,12 +24,12 @@ async def recommend(user_id: int = 1, query: str = Query("", description="Search
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
-@app.post("/add_interaction")
+@app.post("/api/add_interaction")
 async def interact(data: InteractionRequest):
     service.update_interactions(data.dict()) 
     return {"status": "success", "message": "Interaction logged"}
 
-@app.get("/product/{product_id}")
+@app.get("/api/product/{product_id}")
 async def get_product(product_id: str):
     details = service.get_product_details(product_id)
     if not details:

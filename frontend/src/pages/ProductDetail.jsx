@@ -4,7 +4,7 @@ import axios from 'axios';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Star, MessageSquare, Github, Instagram, Linkedin } from 'lucide-react';
 
-const API_BASE = 'http://localhost:8001';
+const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:8001/api' : '/api';
 
 export default function ProductDetail() {
   const { id } = useParams();

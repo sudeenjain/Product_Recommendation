@@ -1,17 +1,19 @@
 import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCj822cVJ5nFky7AYACDsl7H16MyjcF70M",
-  authDomain: "carrerready-ai.firebaseapp.com",
-  projectId: "carrerready-ai",
-  storageBucket: "carrerready-ai.firebasestorage.app",
-  messagingSenderId: "342969536934",
-  appId: "1:342969536934:web:6cf1b014ff9fa06d25bf67",
-  measurementId: "G-65DNXYKWWC"
+  apiKey: "AIzaSyBiq8-NFcDIXRdJS7iWS5jTYlOblO5V0SA",
+  authDomain: "product-recommendation-2edd3.firebaseapp.com",
+  projectId: "product-recommendation-2edd3",
+  storageBucket: "product-recommendation-2edd3.firebasestorage.app",
+  messagingSenderId: "992644599645",
+  appId: "1:992644599645:web:8c941fd9519895a0c222b4",
+  measurementId: "G-G9C7X1X5W0"
 };
 
 const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
 export const auth = getAuth(app);
 const provider = new GoogleAuthProvider();
 

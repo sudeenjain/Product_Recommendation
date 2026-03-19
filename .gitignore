@@ -5,3 +5,4 @@ venv/
 .venv/
 *.csv
 .DS_Store
+.vercel

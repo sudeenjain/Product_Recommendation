@@ -1,9 +1,6 @@
 fastapi
 uvicorn
-pandas
-numpy
-scikit-learn
-scipy
 pydantic
 python-dotenv
 jinja2
+requests

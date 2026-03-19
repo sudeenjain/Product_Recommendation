@@ -5,7 +5,7 @@ import { useNavigate } from 'react-router-dom';
 import { Search, Star, Zap, Activity, TrendingUp, LogOut, Github, Instagram, Linkedin } from 'lucide-react';
 import { logout } from '../firebase';
 
-const API_BASE = 'http://localhost:8001';
+const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:8001/api' : '/api';
 
 export default function Recommendations({ user }) {
   const [query, setQuery] = useState('');
