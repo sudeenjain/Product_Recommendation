@@ -1,0 +1,15 @@
+paths:
+  raw_data: "data/raw/"
+  processed_data: "data/processed/"
+  model_path: "models/"
+
+params:
+  embedding_size: 32
+  batch_size: 64
+  epochs: 10
+  top_k: 10
+
+weights:
+  collaborative: 0.4
+  content: 0.3
+  neural: 0.3
